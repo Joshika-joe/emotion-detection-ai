@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Model files (too large)
+*.h5
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
